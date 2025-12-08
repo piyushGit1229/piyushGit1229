@@ -5,7 +5,7 @@
 <h1 align="center"> Hello Fellow < Developers/ >! <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/wave.gif" width="55px" height="55px"> </h1>
 
 <div align="center">
-  <h2>👨‍💻 Piyush Varma | Developer | DSA Enthusiast | MVP Builder 🚀</h2>
+  <h2>👨‍💻 Piyush Varma | Developer | DSA Enthusiast</h2>
   <p><i>"Turning coffee into code, and ideas into reality ☕💻"</i></p>
 </div>
 
@@ -15,8 +15,8 @@
 <img width="45%" align="right" alt="Coding" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/git-header.svg" />
 
 - 🔭 I’m currently working on **building cool stuff that makes me go ‘wow’ and others go ‘how?’**  
-- 🌱 I’m currently learning **full-stack development (MERN/PERN) to build real-world MVPs that actually solve problems 🚀**  
-- 👯 I’m looking to collaborate on **exciting projects, open-source contributions, and MVPs that make an impact**  
+- 🌱 I’m currently learning **full-stack development (MERN/PERN) to build real-world Projects that actually solve problems 🚀**  
+- 👯 I’m looking to collaborate on **exciting projects, open-source contributions, and projects that make an impact**  
 - 💬 Let’s talk about **code, startups, freelancing, open source, or turning wild ideas into real-world projects**  
 
 ---
