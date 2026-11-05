@@ -51,13 +51,3 @@
 </p>
 
 ---
-
-## 😂 Some Programming Humor (and a little Dark Humor 🕶️)
-
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight" alt="Jokes Card"/>
-</p>
-
-<p align="center"><i>“First I debug, then I cry, then I Google… and finally, I commit.”</i></p>  
-<p align="center"><i>“There are only two hard things in programming: naming things, cache invalidation, and off-by-one errors.”</i></p>  
-<p align="center"><i>“My code doesn’t have bugs… it just develops random features when I least expect it.”</i></p>
