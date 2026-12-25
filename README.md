@@ -103,13 +103,7 @@ Computer Science undergraduate at **Chandigarh University (2023–2027)**, build
 | **Integrations & Cloud** | Cloudinary, Multer, AWS |
 | **Tools** | Git, GitHub, Postman, Docker, CI/CD |
 
-## 📜 Certifications
 
-- SQL, IBM (Coursera)
-- Relational Database Administration (DBA), IBM (Coursera)
-- Data Visualisation, TCS
-
----
 
 ## 📈 GitHub Statistics
 
