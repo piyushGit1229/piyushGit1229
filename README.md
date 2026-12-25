@@ -1,53 +1,98 @@
-<div align="center">
-  <img width="100%" height="250px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/banners/banner7.png" alt="cover" />
+ <div align="center">
+  <img width="100%" height="220px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/banners/banner7.png" alt="Piyush Varma - Software Developer" />
+
+  # Piyush Kumar Varma
+
+  **Software Developer | Python & Backend Engineering | AI-Powered Applications**
+
+  Building practical software solutions through backend engineering, data processing, automation and system integrations.
+
+  [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL) · [LeetCode](YOUR_LEETCODE_URL) · [Email](mailto:varmapiyush864@gmail.com)
 </div>
 
-<h1 align="center"> Hello Fellow < Developers/ >! <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/wave.gif" width="55px" height="55px"> </h1>
+---
+
+## About Me
+
+I'm a Computer Science undergraduate at Chandigarh University (2023–2027), interested in building reliable software that solves practical business problems.
+
+- Developing backend applications and modular REST APIs.
+- Working with Python, SQL and data-processing workflows.
+- Exploring LLM-powered applications, RAG and AI-assisted automation.
+- Building solutions involving data extraction, validation and reconciliation.
+- Practising problem solving through 500+ LeetCode problems.
+
+## Featured Projects
+
+### GSTBridge — GST Invoice Intelligence & Reconciliation
+**Python · FastAPI · PostgreSQL · Pandas · LLM Integration**
+
+A GST-focused invoice processing and reconciliation platform.
+
+- Invoice data extraction from PDF, Excel and CSV files.
+- Data cleaning, GST validation and invoice reconciliation.
+- Detection of missing, duplicate and mismatched records.
+- AI-assisted querying of invoice and reconciliation data.
+
+[GitHub Repository](YOUR_GSTBRIDGE_REPOSITORY) · [Live Demo](YOUR_GSTBRIDGE_DEMO)
+
+### IHMP — Integrated Healthcare Management Platform
+**Python · FastAPI · PostgreSQL · JWT · Alembic**
+
+A modular healthcare management backend supporting patient, doctor and administrator workflows.
+
+- Electronic health records, appointments and prescriptions.
+- Role-based access control and JWT authentication.
+- Modular REST API architecture and database migrations.
+
+[GitHub Repository](https://github.com/piyushGit1229/IHMP_MVP)
+
+### Streamify — Video Streaming Platform
+**React · Node.js · Express · MongoDB · Cloudinary**
+
+- Developed REST APIs using modular MVC architecture.
+- Integrated cloud media uploads and thumbnail workflows.
+- Implemented JWT authentication and protected routes.
+
+[GitHub Repository](https://github.com/piyushGit1229/StreamifyV1)
+
+### Chat-Now — Real-Time Chat Application
+**React · Node.js · Socket.IO · MongoDB**
+
+- Built real-time one-to-one messaging and user presence.
+- Implemented JWT-based authentication and authorization.
+
+[GitHub Repository](https://github.com/piyushGit1229/Chatty)
+
+---
+
+## Technical Skills
+
+**Languages:** Python · C++ · JavaScript · SQL · Java
+
+**Backend:** FastAPI · Node.js · Express.js · REST APIs · JWT
+
+**Data:** Pandas · NumPy · PostgreSQL · MongoDB
+
+**AI:** LLM API Integration · RAG · Prompt Engineering
+
+**Integrations:** Cloudinary · Multer · Socket.IO
+
+**Tools:** Git · GitHub · Postman · Docker
+
+---
+
+## GitHub Statistics
 
 <div align="center">
-  <h2>👨‍💻 Piyush Varma | Developer | DSA Enthusiast</h2>
-  <p><i>"Turning coffee into code, and ideas into reality ☕💻"</i></p>
+  <img src="https://github-readme-stats.vercel.app/api?username=piyushGit1229&show_icons=true&theme=tokyonight&hide_border=true" height="165px" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=piyushGit1229&theme=tokyonight&hide_border=true" height="165px" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushGit1229&layout=compact&theme=tokyonight&hide_border=true" height="150px" />
 </div>
 
 ---
 
-## 🚀 About Me <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/eatSleepCodeRepeat.gif" width="130px" height="130px" align="center">
-<img width="45%" align="right" alt="Coding" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/git-header.svg" />
-
-- 🔭 I’m currently working on **building cool stuff that makes me go ‘wow’ and others go ‘how?’**  
-- 🌱 I’m currently learning **full-stack development (MERN/PERN) to build real-world Projects that actually solve problems 🚀**  
-- 👯 I’m looking to collaborate on **exciting projects, open-source contributions, and projects that make an impact**  
-- 💬 Let’s talk about **code, startups, freelancing, open source, or turning wild ideas into real-world projects**  
-
----
-
-## 🛠️ Skills <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/code.gif" width="42px" height="42px">
-
-<p align="center">
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/reactjs.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/javascript.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/c.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/cpp.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/nodejs.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/express.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/postman.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/postgresql.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/mysql.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/docker.svg"/> &nbsp;
-  <img width="45px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/mongodb.svg"/> &nbsp;
-</p>
-
----
-
-## 📊 GitHub Stats <img src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/gifs/github.gif" width="35px" height="35px">
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=piyushGit1229&show_icons=true&theme=tokyonight&hide_border=true" height="180px"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=piyushGit1229&theme=tokyonight&hide_border=true" height="180px"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushGit1229&layout=compact&theme=tokyonight&hide_border=true" height="160px"/>
-</p>
-
----
+<div align="center">
+  **Interested in backend engineering, AI applications and building solutions for real-world problems.**
+</div>
