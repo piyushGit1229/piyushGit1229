@@ -1,98 +1,133 @@
- <div align="center">
-  <img width="100%" height="220px" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/banners/banner7.png" alt="Piyush Varma - Software Developer" />
+<div align="center">
 
-  # Piyush Kumar Varma
+<img width="100%" height="220" src="https://raw.githubusercontent.com/rahulbanerjee26/githubProfileReadmeGenerator/main/banners/banner7.png" alt="Piyush Kumar Varma, Software Developer" />
 
-  **Software Developer | Python & Backend Engineering | AI-Powered Applications**
+# Piyush Kumar Varma
 
-  Building practical software solutions through backend engineering, data processing, automation and system integrations.
+### Aspiring Forward Deployed Engineer · Python & Backend · AI-Powered Applications
 
-  [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL) · [LeetCode](YOUR_LEETCODE_URL) · [Email](mailto:varmapiyush864@gmail.com)
+I turn business problems into working software through APIs, data pipelines, automation and system integrations.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-varma-b1a13230b)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://piyush-varma-portfolio.vercel.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Piyush_varma_2912/)
+[![Codolio](https://img.shields.io/badge/Codolio-6D28D9?style=for-the-badge)](https://codolio.com/profile/BKXxhChb)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:varmapiyush864@gmail.com)
+
 </div>
 
 ---
 
-## About Me
+## 👋 About Me
 
-I'm a Computer Science undergraduate at Chandigarh University (2023–2027), interested in building reliable software that solves practical business problems.
+Computer Science undergraduate at **Chandigarh University (2023–2027)**, building reliable software for practical problems.
 
-- Developing backend applications and modular REST APIs.
-- Working with Python, SQL and data-processing workflows.
-- Exploring LLM-powered applications, RAG and AI-assisted automation.
-- Building solutions involving data extraction, validation and reconciliation.
-- Practising problem solving through 500+ LeetCode problems.
+- ⚙️ **Backend:** modular REST APIs, authentication and role-based access
+- 📊 **Data:** extraction, cleaning, validation and reconciliation
+- 🤖 **AI:** LLM-powered applications, RAG and AI-assisted automation
+- 🧩 **Problem solving:** 500+ LeetCode problems
 
-## Featured Projects
+## 🎯 How I Approach a Problem
 
-### GSTBridge — GST Invoice Intelligence & Reconciliation
-**Python · FastAPI · PostgreSQL · Pandas · LLM Integration**
-
-A GST-focused invoice processing and reconciliation platform.
-
-- Invoice data extraction from PDF, Excel and CSV files.
-- Data cleaning, GST validation and invoice reconciliation.
-- Detection of missing, duplicate and mismatched records.
-- AI-assisted querying of invoice and reconciliation data.
-
-[GitHub Repository](YOUR_GSTBRIDGE_REPOSITORY) · [Live Demo](YOUR_GSTBRIDGE_DEMO)
-
-### IHMP — Integrated Healthcare Management Platform
-**Python · FastAPI · PostgreSQL · JWT · Alembic**
-
-A modular healthcare management backend supporting patient, doctor and administrator workflows.
-
-- Electronic health records, appointments and prescriptions.
-- Role-based access control and JWT authentication.
-- Modular REST API architecture and database migrations.
-
-[GitHub Repository](https://github.com/piyushGit1229/IHMP_MVP)
-
-### Streamify — Video Streaming Platform
-**React · Node.js · Express · MongoDB · Cloudinary**
-
-- Developed REST APIs using modular MVC architecture.
-- Integrated cloud media uploads and thumbnail workflows.
-- Implemented JWT authentication and protected routes.
-
-[GitHub Repository](https://github.com/piyushGit1229/StreamifyV1)
-
-### Chat-Now — Real-Time Chat Application
-**React · Node.js · Socket.IO · MongoDB**
-
-- Built real-time one-to-one messaging and user presence.
-- Implemented JWT-based authentication and authorization.
-
-[GitHub Repository](https://github.com/piyushGit1229/Chatty)
+**Understand the workflow → Model the data → Integrate the systems → Validate and handle exceptions → Ship and improve**
 
 ---
 
-## Technical Skills
+## 🚀 Featured Projects
 
-**Languages:** Python · C++ · JavaScript · SQL · Java
+### 🧾 GSTBridge — GST Invoice Intelligence & Reconciliation
 
-**Backend:** FastAPI · Node.js · Express.js · REST APIs · JWT
+**Problem:** matching GST invoices by hand is slow and error-prone.
 
-**Data:** Pandas · NumPy · PostgreSQL · MongoDB
+- Extracts invoice data from PDF, Excel and CSV files
+- Cleans data, validates GST details and reconciles invoices
+- Flags missing, duplicate and mismatched records
+- Supports AI-assisted querying of invoice and reconciliation data
 
-**AI:** LLM API Integration · RAG · Prompt Engineering
+`Python` `FastAPI` `PostgreSQL` `Pandas` `LLM Integration`
 
-**Integrations:** Cloudinary · Multer · Socket.IO
+**[💻 Source Code](https://github.com/piyushGit1229/GSTBridge)**
 
-**Tools:** Git · GitHub · Postman · Docker
+### 🏥 IHMP — Integrated Healthcare Management Platform
+
+**Problem:** patient, doctor and admin workflows need one secure, connected system.
+
+- Modular FastAPI backend with PostgreSQL and Alembic migrations
+- JWT authentication with role-based access for patients, doctors and admins
+- EHR, appointments, follow-ups, prescriptions and lab results
+- Allergy tracking, reminders, health logs and an AI-based doctor transcription module
+
+`Python` `FastAPI` `PostgreSQL` `JWT` `Alembic`
+
+**[💻 Source Code](https://github.com/piyushGit1229/IHMP_MVP)**
+
+### 🎬 Streamify — Video Streaming Platform
+
+- Modular REST APIs built with MVC architecture
+- Cloudinary and Multer pipeline for HD uploads and automatic thumbnails
+- JWT authentication with refresh tokens across 10+ protected routes
+
+`React` `Node.js` `Express` `MongoDB` `Cloudinary`
+
+**[🌐 Live Demo](https://streamify-v1.vercel.app/)** · **[💻 Source Code](https://github.com/piyushGit1229/StreamifyV1)**
+
+### 💬 Chat-Now — Real-Time Chat Application
+
+- Real-time one-to-one messaging and live user presence with Socket.IO
+- JWT-based authentication and authorization
+- Responsive, user-focused chat interface
+
+`React` `Node.js` `Socket.IO` `MongoDB`
+
+**[🌐 Live Demo](https://chatty-yvc1.onrender.com/login)** · **[💻 Source Code](https://github.com/piyushGit1229/Chatty)**
+
+### 📶 Sorting Visualizer
+
+- Interactive step-by-step view of sorting comparisons and swaps
+
+`JavaScript`
+
+**[🌐 Live Demo](https://sortingvisualizer-ten.vercel.app/)** · **[💻 Source Code](https://github.com/piyushGit1229/Sorting_Visualizer)**
 
 ---
 
-## GitHub Statistics
+## 🛠️ Technical Skills
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, C++, JavaScript, SQL, Java |
+| **Backend** | FastAPI, Node.js, Express.js, REST APIs, JWT, Socket.IO |
+| **Data & Databases** | Pandas, NumPy, PostgreSQL, MongoDB, Redis |
+| **AI** | LLM API Integration, RAG, Prompt Engineering |
+| **Frontend** | React.js, HTML, CSS, Tailwind CSS, DaisyUI |
+| **Integrations & Cloud** | Cloudinary, Multer, AWS |
+| **Tools** | Git, GitHub, Postman, Docker, CI/CD |
+
+## 📜 Certifications
+
+- SQL, IBM (Coursera)
+- Relational Database Administration (DBA), IBM (Coursera)
+- Data Visualisation, TCS
+
+---
+
+## 📈 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=piyushGit1229&show_icons=true&theme=tokyonight&hide_border=true" height="165px" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=piyushGit1229&theme=tokyonight&hide_border=true" height="165px" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushGit1229&layout=compact&theme=tokyonight&hide_border=true" height="150px" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=piyushGit1229&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com/?user=piyushGit1229&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<br />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyushGit1229&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
 </div>
 
 ---
 
 <div align="center">
-  **Interested in backend engineering, AI applications and building solutions for real-world problems.**
+
+**Open to Forward Deployed, backend and AI engineering opportunities. Let’s build something useful.**
+
+[View all repositories](https://github.com/piyushGit1229?tab=repositories)
+
 </div>
